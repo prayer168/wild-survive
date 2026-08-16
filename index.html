@@ -439,8 +439,13 @@
           <span>本探究活動中的所有濾液都只供觀察與測量，不能飲用；真正野外飲水仍須依可靠水源、官方指引或產品規格處理。</span>
         </div>
 
+        <div class="water-filter-deck-actions">
+          <p>每張投影片獨立成頁；點擊下方按鈕可進入全螢幕播放模式。</p>
+          <button type="button" class="button button-primary" id="water-filter-fullscreen">全螢幕播放</button>
+        </div>
+
         <div class="water-filter-deck-grid" aria-label="野外求生濾水器探究 30 張投影片">
-          <figure class="water-filter-slide"><img src="assets/presentations/water-filter/slide-01.png" alt="第 1 張投影片：從看起來乾淨走向用證據判斷；野外求生濾水器探究" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span>01</span><strong>從「看起來乾淨」走向「用證據判斷」</strong></figcaption></figure>
+          <figure class="water-filter-slide"><img src="assets/presentations/water-filter/slide-01.png" alt="第 1 張投影片：從看起來乾淨走向用證據判斷；野外求生濾水器探究" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async"><figcaption><span>01</span><strong>從「看起來乾淨」走向「用證據判斷」</strong></figcaption></figure>
           <figure class="water-filter-slide"><img src="assets/presentations/water-filter/slide-02.png" alt="第 2 張投影片：先判斷來源，再談處理方法" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span>02</span><strong>先判斷來源，再談處理方法</strong></figcaption></figure>
           <figure class="water-filter-slide"><img src="assets/presentations/water-filter/slide-03.png" alt="第 3 張投影片：尋找水源的第一個判斷" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span>03</span><strong>尋找水源的第一個判斷</strong></figcaption></figure>
           <figure class="water-filter-slide"><img src="assets/presentations/water-filter/slide-04.png" alt="第 4 張投影片：野外材料也要有選擇標準" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span>04</span><strong>野外材料也要有選擇標準</strong></figcaption></figure>
@@ -471,6 +476,31 @@
           <figure class="water-filter-slide"><img src="assets/presentations/water-filter/slide-29.png" alt="第 29 張投影片：把工程迭代說成一個證據故事" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span>29</span><strong>把工程迭代說成一個證據故事</strong></figcaption></figure>
           <figure class="water-filter-slide"><img src="assets/presentations/water-filter/slide-30.png" alt="第 30 張投影片：把野外求生、探究與工程設計連起來" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span>30</span><strong>把野外求生、探究與工程設計連起來</strong></figcaption></figure>
         </div>
+
+        <dialog class="water-filter-player" id="water-filter-player" aria-labelledby="water-filter-player-title">
+          <div class="water-filter-player-shell">
+            <div class="water-filter-player-toolbar">
+              <div>
+                <p class="section-number">WATER FILTER INQUIRY</p>
+                <h2 id="water-filter-player-title">野外求生濾水器探究</h2>
+              </div>
+              <button type="button" class="water-filter-player-close" id="water-filter-player-close" aria-label="關閉全螢幕播放">關閉</button>
+            </div>
+            <div class="water-filter-player-stage">
+              <button type="button" class="water-filter-player-nav" id="water-filter-player-prev" aria-label="上一張投影片">←</button>
+              <figure>
+                <img id="water-filter-player-image" src="assets/presentations/water-filter/slide-01.png" alt="第 1 張投影片" width="1920" height="1080">
+                <figcaption id="water-filter-player-caption">從「看起來乾淨」走向「用證據判斷」</figcaption>
+              </figure>
+              <button type="button" class="water-filter-player-nav" id="water-filter-player-next" aria-label="下一張投影片">→</button>
+            </div>
+            <div class="water-filter-player-footer">
+              <span id="water-filter-player-count">1 / 30</span>
+              <button type="button" class="water-filter-player-autoplay" id="water-filter-player-autoplay" aria-pressed="false">自動播放</button>
+              <span>方向鍵切換 · Esc 關閉</span>
+            </div>
+          </div>
+        </dialog>
       </div>
     </section>
 
@@ -874,5 +904,6 @@
   </footer>
   <script src="js/fire-learning.js" defer></script>
   <script src="js/navigation-learning.js" defer></script>
+  <script src="js/water-filter-playback.js" defer></script>
 </body>
 </html>

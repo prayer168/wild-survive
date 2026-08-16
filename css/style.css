@@ -620,26 +620,61 @@ a:focus-visible { outline: 3px solid var(--amber-light); outline-offset: 4px; bo
   .fire-panel, .sim-flame { animation: none !important; }
 }
 
-/* Water-filter inquiry deck — each original slide is preserved as a full-frame image. */
-.water-filter-deck { background: #f1ece1; }
+/* Water-filter inquiry deck — one slide per page with a fullscreen playback view. */
+.water-filter-deck { padding-bottom: 0; background: #f1ece1; }
 .water-filter-deck-head { align-items: end; margin-bottom: 28px; }
 .water-filter-deck-head > p { max-width: 680px; margin-bottom: 0; color: var(--muted); }
-.water-filter-deck-note { display: grid; gap: 6px; margin-bottom: 30px; padding: 18px 22px; color: var(--pine-900); background: #f7e5d8; border-left: 4px solid var(--danger); border-radius: 0 16px 16px 0; }
+.water-filter-deck-note { display: grid; gap: 6px; margin-bottom: 24px; padding: 18px 22px; color: var(--pine-900); background: #f7e5d8; border-left: 4px solid var(--danger); border-radius: 0 16px 16px 0; }
 .water-filter-deck-note strong { font-size: 18px; }
 .water-filter-deck-note span { color: var(--muted); line-height: 1.7; }
-.water-filter-deck-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.water-filter-slide { margin: 0; overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 14px 34px rgba(44, 48, 35, .09); }
-.water-filter-slide img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #fbfaf6; }
-.water-filter-slide figcaption { display: flex; gap: 12px; align-items: baseline; padding: 14px 16px 16px; }
+.water-filter-deck-actions { display: flex; gap: 24px; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.water-filter-deck-actions p { margin: 0; color: var(--muted); font-size: 14px; }
+.water-filter-deck-actions .button { border: 0; font: inherit; cursor: pointer; }
+.water-filter-deck-grid { display: grid; grid-template-columns: 1fr; gap: 0; margin: 48px calc(50% - 50vw) 0; scroll-snap-type: y proximity; }
+.water-filter-slide { min-height: calc(100svh - 74px); display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 20px; align-items: center; margin: 0; padding: clamp(28px, 5vw, 72px) max(24px, calc((100vw - 1180px) / 2)); overflow: hidden; background: #efe9dd; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); scroll-snap-align: start; }
+.water-filter-slide:nth-child(even) { background: #e7e2d6; }
+.water-filter-slide img { width: min(100%, 1180px); max-height: calc(100svh - 170px); margin: 0 auto; aspect-ratio: 16 / 9; object-fit: contain; background: #fbfaf6; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(44, 48, 35, .12); cursor: zoom-in; }
+.water-filter-slide img:focus-visible { outline: 4px solid var(--amber); outline-offset: 5px; }
+.water-filter-slide figcaption { width: min(100%, 1180px); display: flex; gap: 12px; align-items: baseline; margin: 0 auto; }
 .water-filter-slide figcaption span { flex: 0 0 auto; color: var(--amber); font-size: 12px; font-weight: 900; letter-spacing: .12em; }
-.water-filter-slide figcaption strong { color: var(--pine-900); font-size: 16px; line-height: 1.5; }
+.water-filter-slide figcaption strong { color: var(--pine-900); font-size: 17px; line-height: 1.5; }
 
-@media (max-width: 820px) {
-  .water-filter-deck-grid { grid-template-columns: 1fr; }
+.water-filter-player { width: 100vw; max-width: none; height: 100svh; max-height: none; inset: 0; margin: 0; padding: 0; overflow: hidden; color: var(--white); background: var(--pine-950); border: 0; }
+.water-filter-player::backdrop { background: rgba(5, 14, 11, .9); }
+.water-filter-player-shell { min-height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 14px; padding: clamp(16px, 3vw, 32px) clamp(18px, 5vw, 72px); }
+.water-filter-player-toolbar, .water-filter-player-footer { display: flex; gap: 18px; align-items: center; justify-content: space-between; }
+.water-filter-player-toolbar .section-number { margin-bottom: 6px; color: var(--amber-light); }
+.water-filter-player-toolbar h2 { margin: 0; font-family: "Noto Serif TC", "PMingLiU", serif; font-size: clamp(22px, 3vw, 40px); }
+.water-filter-player-close, .water-filter-player-nav, .water-filter-player-autoplay { min-height: 44px; padding: 9px 16px; color: var(--white); background: transparent; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; font: inherit; cursor: pointer; }
+.water-filter-player-close:hover, .water-filter-player-nav:hover, .water-filter-player-autoplay:hover { color: var(--pine-950); background: var(--amber-light); border-color: var(--amber-light); }
+.water-filter-player-stage { min-height: 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: clamp(12px, 3vw, 40px); align-items: center; }
+.water-filter-player-stage figure { min-width: 0; margin: 0; }
+.water-filter-player-stage img { width: 100%; max-height: calc(100svh - 190px); margin: 0 auto; object-fit: contain; background: #fbfaf6; }
+.water-filter-player-stage figcaption { margin-top: 12px; color: rgba(255,255,255,.78); text-align: center; font-size: 14px; }
+.water-filter-player-nav { width: 52px; height: 52px; padding: 0; font-size: 28px; }
+.water-filter-player-footer { color: rgba(255,255,255,.68); font-size: 13px; }
+.water-filter-player-footer > span:first-child { color: var(--amber-light); font-weight: 800; letter-spacing: .1em; }
+body.water-filter-player-open { overflow: hidden; }
+
+@media (max-width: 700px) {
+  .water-filter-deck-actions { align-items: flex-start; flex-direction: column; }
+  .water-filter-slide { min-height: calc(100svh - 74px); padding-inline: 16px; }
+  .water-filter-player-stage { grid-template-columns: 1fr; gap: 12px; }
+  .water-filter-player-stage figure { grid-row: 1; }
+  .water-filter-player-nav { position: fixed; bottom: 74px; z-index: 1; }
+  #water-filter-player-prev { left: 18px; }
+  #water-filter-player-next { right: 18px; }
+  .water-filter-player-footer { padding-bottom: env(safe-area-inset-bottom); }
 }
 
 @media (max-width: 560px) {
   .water-filter-deck-note { padding: 16px 18px; }
-  .water-filter-slide figcaption { padding: 12px 14px 14px; }
   .water-filter-slide figcaption strong { font-size: 15px; }
+  .water-filter-player-toolbar h2 { font-size: 23px; }
+  .water-filter-player-toolbar .section-number { font-size: 9px; }
+  .water-filter-player-close, .water-filter-player-autoplay { padding-inline: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .water-filter-deck-grid { scroll-snap-type: none; }
 }
