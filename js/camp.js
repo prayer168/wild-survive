@@ -5,7 +5,7 @@
     {
       title: '找到方向', time: '15–40 分鐘', duration:25,
       goal: '讓指南針保持水平，避開金屬與磁性物，辨認東西南北，再用地標確認。',
-      materials: '每組指南針 1 個、校園任務卡、安全範圍與地標。',
+      materials: ['每組：指南針 1 個，3 組共 3 個；全場另備 1 個，共 4 個。','每組：校園定向任務卡 1 套、紀錄紙 1 份、筆 1 支。','全場共用：東西南北方位標示、地標／任務卡、安全範圍與集合點標示各 1 套，計時器 1 個。','雨天替代：室內方位圖或方格路線圖每組 1 份；指南針沿用，場地由講師先實測。'],
       steps: ['講師先實測校園四方位、標出地標；學生玩「人體指南針」，指出講師指定方向。','保持指南針水平，離開金屬與磁性物，等磁針穩定。由講師示範北端辨識，不只靠針的顏色猜。','依實測任務卡在安全範圍尋寶；不因網頁示意路線跨越校園警戒線。'],
       lower: '用身體指出四方位，與同伴一起找地標。', upper: '加入八方位或簡單方位角，解釋磁北與地圖真北可能不同。',
       evidence: '用指南針指出四方位，並說出一個可能干擾讀值的物品。',
@@ -18,7 +18,7 @@
     {
       title:'一條繩子的力量',time:'40–65 分鐘',duration:25,
       goal:'至少完成兩種繩結，能說出適合用途，再用玩偶或輕物練習固定。',
-      materials:'每人一段軟繩，每組玩偶或輕量求生包、安全低固定點。',
+      materials:['每人：軟繩／傘繩練習段 1 段，12 人共 12 段；繩端由成人課前處理。','每組：玩偶或輕量求生包 1 個，共 3 個；安全低固定柱／桿 1 處，共 3 處，由成人確認穩固。','全場共用：不同顏色示範繩 1 組、三種繩結步驟卡 1 套、警戒線／動線標示 1 套。','紀錄與雨天：每組紀錄紙 1 份、筆 1 支；室內沿用材料，以安全低固定點練習。'],
       steps:['成人用不同顏色繩端慢速示範，讓每位學生先分清工作端與主繩。','練習平結、雙半結；高年級挑戰稱人結（固定繩圈）。拉整、檢查，再由成人確認。','不跨警戒線，用繩結固定輕物或把玩偶移回安全區；不把繩圈套在人身上。'],
       lower:'先練平結與雙半結，協助握繩、辨識繩端。',upper:'加做稱人結，說明為什麼固定物品與承載人體是不同任務。',
       evidence:'現場正確完成至少兩種繩結，說出一項用途與一項限制。',
@@ -33,7 +33,7 @@
     {
       title:'生火科學 × 火箭爐',time:'65–105 分鐘',duration:40,
       goal:'說出熱、燃料、氧氣三要素，排出燃料分級，解釋進氣與熱氣上升。',
-      materials:'預製穩固火箭爐、乾燥火絨／細柴／燃料木、耐熱墊、長夾、合適滅火設備；冷態模型另備紙筒、紙帶與小風扇。',
+      materials:['每組冷態練習：乾燥火絨（棉花或細纖維）、引火柴（細枝／木片）、燃料木（較粗乾木）各 1 份，共 3 套；火三角與燃料排序卡各 1 套。','成人示範共用：預製、修邊且結構穩固的教學火箭爐 1–2 組；每爐配耐熱墊、長夾、金屬盤各 1 件。','成人控管：打火石或點火器 1 套、示範燃料 1 批；備耐熱手套，型式與數量依設備及成人操作人數配置。','安全配置共用：熱區與冷卻區警戒標示、水桶與足量清水、滅火毯、適用滅火器材；數量依場地、爐型及校方要求配置，不以固定套數取代安全評估。','雨天／禁火替代：每組紙筒或預製 L 形冷態模型 1 套、紙帶 1 份；小風扇全場共用 1 個，可輪流觀察。透明盒可作模型支架；紙材模型絕不點火。','紀錄：每組觀察紙 1 份、筆 1 支；計時器全場共用 1 個。'],
       steps:['0–8 分：火三角快問快答，比較乾濕、粗細材料。','8–15 分：排出「火絨 → 引火柴 → 燃料木」，用未點燃材料設計搭柴。','15–25 分：觀察 L 形通道，預測進氣不順的影響；實爐不做堵口實驗。','25–35 分：僅在許可與天候合適的戶外由成人示範；高年級協助送柴須成人一對一監督。','35–40 分：由成人依設備規範熄火，隔離冷卻區；學生回顧觀察。'],
       lower:'排序燃料、觀察氣流示意與冷態模型，不操作明火。',upper:'解釋氧氣供應、熱氣上升與煙霧的關係；送柴僅限成人一對一監督。',
       evidence:'能說出火三角、正確排序三種燃料，解釋進氣與上升通道的作用。',
@@ -46,7 +46,7 @@
     {
       title:'荒野濾水器',time:'105–135 分鐘',duration:30,
       goal:'設計濾材層次，以相同水量比較流速與清澈度，說明過濾的限制。',
-      materials:'成人預切透明瓶、濾布或棉、細砂、粗砂、小礫石、大礫石、容器與人工混濁水。',
+      materials:['每組濾水器：成人預切並包覆銳邊的透明寶特瓶 1 個、瓶口濾布或棉 1 份、細砂／粗砂／小礫石／大礫石各 1 份，共 3 套。濾材用量依瓶身大小課前試裝。','每組容器：混濁水分裝容器 1 個、濾出水收集容器 1 個，共各 3 個；另備相同刻度量杯每組 1 個，共 3 個，便於控制水量。','全場共用：人工混濁水 1 批、清洗與收整用清水 1 批、實驗廢水收集桶 1 個；每組取得相同體積，水量由講師按試做結果準備。','每組：觀察紀錄表 1 份、筆 1 支、計時工具 1 個（可共用或輪流）；每個水樣與接水容器貼「實驗用，不可飲用」。','選配：活性碳每組 1 份，只作延伸觀察，不是基本必備，也不保證飲用安全。','雨天替代：沿用濾水材料，另備每組防水托盤／桌面保護墊 1 個，共 3 個，於室內安全區操作。'],
       steps:['只用人工混濁水，比較顏色與懸浮物；不品嘗、不直接嗅聞未知水樣。','瓶口朝下，瓶口用濾布固定；沿水流由大礫石、小礫石、粗砂、細砂到濾布。濾布也支撐上方材料。','每組倒入相同體積的水，記錄收集相同水量所需時間及清澈度。一次只改一個條件；濾材量、倒水方式等盡量相同。','比較結果，討論看不見的微生物與溶解污染物；濾出水集中處理。'],
       lower:'描述前後外觀、協助倒入講師分裝的等量水。',upper:'控制水量與濾材量，記錄時間；說明流速快不等於過濾好。',
       evidence:'記錄一次公平比較，並說出「清澈不等於可飲用」。',
@@ -59,7 +59,7 @@
     {
       title:'緊急庇護所',time:'135–160 分鐘',duration:25,
       goal:'應用繩結，用防水布搭出遮蔽，觀察風向與排水，再依測試改良。',
-      materials:'每組防水布、繩子、大夾子、安全低固定點與噴水壺。',
+      materials:['每組：可遮蔽 1–2 人的防水布 1 塊，共 3 塊；搭設繩索、大型夾子各 1 套，共 3 套，繩長與夾數依課前試搭配置。','每組：經成人確認的安全低固定點 1 組，共 3 組；繩索可與繩結課共用，但需另確認長度與數量足夠。','每組測試：噴水壺 1 個，共 3 個，少量清水 1 份；觀察紀錄紙 1 份、筆 1 支。','全場共用：動線與拉繩警示標示 1 套、計時器 1 個、收整用布與垃圾袋 1 批。','雨天替代：每組小塊防水布、短繩、夾子、成人確認穩固的桌面低支架各 1 套，共 3 套；接水托盤每組 1 個。只做小模型與少量噴水，避開電器。'],
       steps:['5 分：講師勘查地點，避開危險設施、枯枝與低窪積水，確認安全動線。','15 分：搭出可遮蔽 1–2 人的簡易庇護。低固定點、布面有坡度、開口不直接迎風、繩索不橫跨走道。','5 分：學生先退出庇護，由成人控制少量噴水測試，觀察積水與漏水後改良，最後拆除與復原。'],
       lower:'夾布、觀察水流並描述漏水位置。',upper:'選用合適繩結、調整坡度與迎風面，說明改良依據。',
       evidence:'庇護具排水坡度且固定安全，能根據人工降雨測試提出一項改良。',
@@ -71,7 +71,7 @@
     {
       title:'SOS 求救挑戰',time:'160–175 分鐘',duration:15,
       goal:'提出至少兩種提高可見度或可聽度的方法，說清楚求救所需資訊。',
-      materials:'哨子、反光板、醒目布、紙板、繩索與安全空地。',
+      materials:['每組：哨子 1 個、反光板或鏡面 1 面，共各 3 個；哨子固定個人使用，不共用吹嘴。','每組：醒目布條、製作大型 SOS 的紙板、地面排字用繩各 1 套，共 3 套；尺寸與用量依可用安全區域配置。','每組：模擬求救通報卡 1 份、紀錄紙 1 份、筆 1 支，共各 3 份／支。','全場共用：安全空地與活動範圍標示 1 套；手機或通訊工具 1 部由成人保管，模擬通話不撥打緊急號碼。','雨天替代：沿用紙板、醒目布與通報卡，在室內排字、比較可見度並模擬通報；哨音練習須先告知校方與周邊人員。'],
       steps:['在安全區用醒目布或紙板排大型 SOS，討論與背景的對比，不破壞植被。','比較哨音、反光、顏色與地面圖形的適用情境。練哨音要先告知校方與周邊人員，避免誤報。','兩人一組角色扮演求救通話：位置、人數、傷況、目前危險與回電方式。這是模擬，不實際撥打緊急電話。'],
       lower:'排醒目標誌，說出地標與人數。',upper:'比較聲光訊號的限制，完整模擬通報位置、傷況、人數與現場風險。',
       evidence:'提出至少兩種訊號，完成包含位置、人數與傷況的模擬通報。',
@@ -100,7 +100,7 @@
   function render() {
     const m=missions[current],rain=$('#rain').checked;
     const alternative=rain? (current===2?'全程改用冷態模型、紙帶與小風扇，不點火、不燃燒。用風扇只示意流向，不代表熱對流的實測結果。依原40分鐘順序進行火三角、燃料排序、結構預測、模型觀察與收整。':current===4?'取消戶外搭設；改在安全室內以桌面小模型練習坡度、固定與少量噴水測試，避開電器。':current===0?'改在室內做方位模擬；指南針仍要避開金屬與磁性物，以講師實測為準。':'移至校方指定的安全室內空間，保留本關低風險活動。'):'';
-    root.innerHTML=`<p class="time">任務 ${current+1} / 6 · ${m.time} · ${m.duration} 分鐘</p><h2 id="mission-title">${m.title}</h2><p class="mission-lead">${m.goal}</p>${alternative?`<aside class="safety"><strong>雨天／禁止明火課程</strong><p>${alternative}</p></aside>`:''}<p><strong>準備材料：</strong>${m.materials}</p><h3>現場任務</h3><ol>${m.steps.map(s=>`<li>${rain&&current===2&&s.startsWith('25–35')?'25–35 分：以冷態模型觀察通道；紙帶顯示小風扇吹送的流向，全程不燃燒。':rain&&current===4?s.replace('搭出可遮蔽 1–2 人的簡易庇護','改做桌面庇護小模型'):s}</li>`).join('')}</ol><aside class="safety"><strong>先讀安全界線</strong><p>${m.safety}</p></aside><div class="activity">${m.activity}<h3>學習檢核</h3><p>${m.question}</p><div class="choices">${m.options.map((s,i)=>`<button type="button" data-answer="${i}" aria-pressed="${answers[current]===i}">${s}</button>`).join('')}</div><p id="answer-result" class="feedback" role="status">${answers[current]===null?'請先選擇，再核對理由。':m.feedback[answers[current]]}</p><button type="button" class="quiet" id="retry">重做本關檢核</button></div><h3>混齡分工</h3><p><strong>低年級：</strong>${m.lower}<br><strong>高年級：</strong>${m.upper}</p><div class="record"><h3>現場成功證據</h3><p>${m.evidence}</p><p class="small">由講師觀察實作後回饋。頁面檢核只代表情境判斷，不是技能證照。</p></div>${m.link?`<a class="text-link" href="${m.link}">${m.linkText} →</a>`:''}<div class="tools"><button type="button" id="previous" class="quiet" ${current===0?'disabled':''}>上一關</button><button type="button" id="next" ${current===5?'disabled':''}>下一關</button></div>`;
+    root.innerHTML=`<p class="time">任務 ${current+1} / 6 · ${m.time} · ${m.duration} 分鐘</p><h2 id="mission-title">${m.title}</h2><p class="mission-lead">${m.goal}</p>${alternative?`<aside class="safety"><strong>雨天／禁止明火課程</strong><p>${alternative}</p></aside>`:''}<section class="materials" aria-label="本關材料清單"><h3>材料清單</h3><p class="small">以 12 人、3 組估算；原企劃未指定的細項數量為備課建議，可依實際人數調整。跨關共用器材不需重複購置。全場另備急救箱、手套、垃圾袋與任務卡各 1 批，由成人管理。</p><ul>${m.materials.map(item=>`<li>${item}</li>`).join('')}</ul></section><h3>現場任務</h3><ol>${m.steps.map(s=>`<li>${rain&&current===2&&s.startsWith('25–35')?'25–35 分：以冷態模型觀察通道；紙帶顯示小風扇吹送的流向，全程不燃燒。':rain&&current===4?s.replace('搭出可遮蔽 1–2 人的簡易庇護','改做桌面庇護小模型'):s}</li>`).join('')}</ol><aside class="safety"><strong>先讀安全界線</strong><p>${m.safety}</p></aside><div class="activity">${m.activity}<h3>學習檢核</h3><p>${m.question}</p><div class="choices">${m.options.map((s,i)=>`<button type="button" data-answer="${i}" aria-pressed="${answers[current]===i}">${s}</button>`).join('')}</div><p id="answer-result" class="feedback" role="status">${answers[current]===null?'請先選擇，再核對理由。':m.feedback[answers[current]]}</p><button type="button" class="quiet" id="retry">重做本關檢核</button></div><h3>混齡分工</h3><p><strong>低年級：</strong>${m.lower}<br><strong>高年級：</strong>${m.upper}</p><div class="record"><h3>現場成功證據</h3><p>${m.evidence}</p><p class="small">由講師觀察實作後回饋。頁面檢核只代表情境判斷，不是技能證照。</p></div>${m.link?`<a class="text-link" href="${m.link}">${m.linkText} →</a>`:''}<div class="tools"><button type="button" id="previous" class="quiet" ${current===0?'disabled':''}>上一關</button><button type="button" id="next" ${current===5?'disabled':''}>下一關</button></div>`;
     root.querySelectorAll('[data-answer]').forEach(b=>b.addEventListener('click',()=>{
       const chosen=Number(b.dataset.answer);answers[current]=chosen;attempts[current]=true;completed[current]=chosen===m.answer;
       root.querySelectorAll('[data-answer]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
@@ -140,7 +140,7 @@
   const schedule=[['0–15 分','任務啟動','隊名、分工、安全範圍與停看想做'],...missions.map(m=>[m.time,m.title,m.evidence]),['175–180 分','總結與收整','口頭回顧、清點器材、成人確認冷卻']];
   $('#schedule-body').innerHTML=schedule.map(row=>`<tr>${row.map((c,i)=>i===0?`<th scope="row">${c}</th>`:`<td>${c}</td>`).join('')}</tr>`).join('');
   const printRecords=document.createElement('div');printRecords.className='print-records';document.querySelector('.teacher').append(printRecords);
-  const preparePrint=()=>{printRecords.innerHTML='<h2>六關學習與觀察紀錄</h2><p>組別：＿＿＿＿　講師：＿＿＿＿　日期：＿＿＿＿</p>'+missions.map((m,i)=>`<section><h3>任務 ${i+1}｜${m.title}</h3><p>${m.evidence}</p><p>網頁判斷：${completed[i]?'通過':attempts[i]?'需再練習':'尚未作答'}；現場操作：□可獨立完成 □需協助 □需再練習</p><p>觀察／改良：________________________________________________</p></section>`).join('');};
+  const preparePrint=()=>{printRecords.innerHTML='<h2>六關學習與觀察紀錄</h2><p>組別：＿＿＿＿　講師：＿＿＿＿　日期：＿＿＿＿</p><p>材料以12人、3組估算；原企劃未指定的細項數量為備課建議。跨關共用不重複購置；全場另備急救箱、手套、垃圾袋與任務卡各1批，由成人管理。</p>'+missions.map((m,i)=>`<section><h3>任務 ${i+1}｜${m.title}</h3><p>${m.evidence}</p><h4>本關材料</h4><ul>${m.materials.map(item=>`<li>${item}</li>`).join('')}</ul><p>網頁判斷：${completed[i]?'通過':attempts[i]?'需再練習':'尚未作答'}；現場操作：□可獨立完成 □需協助 □需再練習</p><p>觀察／改良：________________________________________________</p></section>`).join('');};
   window.addEventListener('beforeprint',preparePrint);$('#print').addEventListener('click',()=>{preparePrint();window.print();});
   render();
 })();
