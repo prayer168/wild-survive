@@ -12,21 +12,63 @@
 </head>
 <body>
   <a class="skip" href="#mission">跳到目前任務</a>
-  <header class="masthead"><a href="index.html">野外求生安全手冊 <span>／ 回到完整教材</span></a><a href="#teacher">教師準備</a></header>
+  <header class="masthead"><a href="index.html">野外求生安全手冊 <span>／ 回到完整教材</span></a><a href="#materials-total">材料總清單</a><a href="#teacher">教師準備</a></header>
   <main>
     <noscript><p>六關互動需要 JavaScript。請啟用 JavaScript 後重新整理；下方課前準備仍可閱讀，完整課程見<a href="docs/camp-course-mapping.md">課程對照表</a>。</p></noscript>
     <section class="intro">
       <div><h1>校園野外求生<br>挑戰營</h1><p class="motto">停、看、想、做。<br>先安全，再求生。</p><p>2026 年 12 月 13 日 · 國小 1–6 年級<br>180 分鐘 · 12 人以下 · 3 組混齡合作</p></div>
-      <div class="brief"><h2>今天，組成一支會判斷的探險隊。</h2><p>從找到方向到發出求救訊號，完成六項校園模擬任務。這是練習課程順序；真實遇險先避開立即危險、求助與待援，不必依序闖關。</p><div class="startup"><strong>0–15 分鐘｜任務啟動</strong><p>確認安全範圍與集合點，組隊取隊名。每關輪替隊長、安全官、操作員、紀錄員；3 人一組時兼任紀錄員。低年級操作前先由成人示範。</p></div><a class="primary" href="#mission">開始第一項任務</a><a class="text-link" href="#schedule">查看 180 分鐘流程</a></div>
+      <div class="brief"><h2>今天，組成一支會判斷的探險隊。</h2><p>從找到方向到發出求救訊號，完成六項校園模擬任務。這是練習課程順序；真實遇險先避開立即危險、求助與待援，不必依序闖關。</p><div class="startup"><strong>0–15 分鐘｜任務啟動</strong><p>確認安全範圍與集合點，組隊取隊名。每關輪替隊長、安全官、操作員、紀錄員；3 人一組時兼任紀錄員。低年級操作前先由成人示範。</p></div><a class="primary" href="#mission">開始第一項任務</a><a class="text-link" href="#schedule">查看 180 分鐘流程</a><a class="text-link" href="#materials-total">查看材料總清單</a></div>
     </section>
     <section class="workspace" aria-label="六項營隊任務">
       <aside class="route"><h2>任務路線</h2><p id="progress" role="status">完成 0 / 6 項學習檢核</p><nav id="mission-nav" aria-label="選擇營隊任務"></nav><label class="mode"><input type="checkbox" id="rain"> 雨天／禁止明火模式</label><p class="small">模式只切換課程指引。強風、下雨、空品不佳或校方不允許時，取消明火及戶外搭設。</p><button id="reset" class="quiet" type="button">重設全部練習</button><p class="small">進度只在本次頁面保留；重新整理即重設，不記錄姓名。</p></aside>
       <article id="mission" tabindex="-1" aria-labelledby="mission-title"></article>
     </section>
     <section class="schedule" id="schedule"><h2>180 分鐘帶課流程</h2><p>以活動開始後的經過分鐘標示；實際開始時刻由講師安排。</p><div class="table-wrap"><table><caption>營隊時間表</caption><thead><tr><th scope="col">經過時間</th><th scope="col">任務</th><th scope="col">完成證據</th></tr></thead><tbody id="schedule-body"></tbody></table></div></section>
-    <section class="teacher" id="teacher"><h2>教師準備與現場觀察</h2><p>所有瓶身切割、金屬加工與銳邊處理都在課前由成人完成。練習頁通過不代表已具備實作能力，請另做現場觀察。</p><div class="teacher-columns"><div><h3>開課前確認</h3><ul><li>校方明火許可、天候、場地、集合點與緊急處理流程。</li><li>指南針每組 1 個、備用 1 個；軟繩每人 1 段，玩偶或求生包每組 1 個。</li><li>預製穩固火箭爐 1–2 組、耐熱墊、長夾、金屬盤；依場地備水桶、滅火毯及適用滅火器材。</li><li>成人課前試燒並確認熄火方式。熱區以企劃書「至少半徑 1 公尺」為起點，依設備說明、風向與場地擴大，不能視為通用安全距離。</li><li>每組濾瓶、濾布、砂、礫石、容器及人工混濁水；容器貼「實驗用，不可飲用」，與水杯分開。</li><li>每組防水布、夾子、繩索、安全固定點、噴水壺、哨子、反光板、醒目布、紙板。</li><li>共用任務卡、計時器、急救箱、手套、垃圾袋；雨天備冷態模型、紙帶與小風扇。</li></ul></div><div><h3>各關輪替的工作</h3><dl><dt>隊長</dt><dd>讀任務、協調分工、確認收整。</dd><dt>安全官</dt><dd>提醒安全範圍；發現風險立即請成人處理，不代替成人監督。</dd><dt>操作員</dt><dd>按講師指示使用器材，輪流操作。</dd><dt>紀錄員</dt><dd>記錄預測、觀察、改良與理由。</dd></dl><h3>停止活動與求助</h3><p>發生燙傷、割傷、誤飲、煙霧或跌倒時，立即停止該區操作並通知負責成人，依校園急救流程處置；急迫危險由成人通報 119。不要讓其他學生繼續接近熱爐或事故區。</p></div></div><h3>175–180 分鐘｜總結與收整</h3><p>每組說出一項「今天改變的判斷」：迷途不亂走、繩結不承載人體、熱爐不可碰、清水未必能喝、庇護要測試、求救要說位置。清點器材、處理實驗水、確認爐體由成人完全冷卻後收納，最後頒發徽章或證書。</p><button class="quiet" id="print" type="button">列印課程與六關學習紀錄</button></section>
+    <section class="schedule" id="materials-total" aria-labelledby="materials-total-title">
+      <h2 id="materials-total-title">180 分鐘求生挑戰營材料總清單</h2>
+      <p>依 <strong>12 人、3 組</strong>彙整。下表為全場準備總量；跨關共用物品合併列出，不把同一套器材重複加總。企劃未指定的細項數量為備課建議，可依人數與課前試做調整。</p>
+      <div class="table-wrap"><table class="materials-total-table">
+        <caption>六關材料與共用器材一覽</caption>
+        <thead><tr><th scope="col">材料／器材</th><th scope="col">全場總量</th><th scope="col">使用課程與備註</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">指南針</th><td>4 個</td><td>方位：3 組各 1 個，另備 1 個。</td></tr>
+          <tr><th scope="row">方位、地標及定向任務卡</th><td>任務卡 3 套；方位／地標標示 1 套</td><td>方位；另備室內方位圖或格網路線圖 3 份。</td></tr>
+          <tr><th scope="row">個人軟繩／傘繩練習段</th><td>12 段</td><td>繩結：每人 1 段，成人先處理繩端。</td></tr>
+          <tr><th scope="row">不同顏色示範繩、繩結步驟卡</th><td>各 1 組／套</td><td>繩結：示範平結、雙半結、稱人結。</td></tr>
+          <tr><th scope="row">玩偶或輕量求生包</th><td>3 個</td><td>繩結：每組 1 個，只作輕物練習。</td></tr>
+          <tr><th scope="row">搭設／地面排字用繩、大型夾子</th><td>各 3 套</td><td>庇護、SOS；可與繩結課共用，課前確認繩長、夾數及各用途所需量足夠。</td></tr>
+          <tr><th scope="row">安全低固定點</th><td>3 組</td><td>繩結、庇護共用；由成人勘查確認，不需另購危險高架。</td></tr>
+          <tr><th scope="row">乾燥火絨、引火柴、燃料木</th><td>冷態排序 3 套；成人示範另備 1 批</td><td>生火：每套含三種材料各 1 份；燃料用量由試燒決定。</td></tr>
+          <tr><th scope="row">火三角、燃料排序卡</th><td>各 3 套</td><td>生火：每組各 1 套。</td></tr>
+          <tr><th scope="row">預製教學火箭爐</th><td>1–2 組</td><td>生火：成人課前完成加工、修邊與試燒。</td></tr>
+          <tr><th scope="row">耐熱墊、長夾、金屬盤</th><td>各 1–2 件</td><td>每爐各配 1 件，隨爐數準備。</td></tr>
+          <tr><th scope="row">打火石或點火器、耐熱手套</th><td>點火工具 1 套；手套依成人操作人數配置</td><td>生火：成人保管及使用，不準備酒精或汽油等助燃液。</td></tr>
+          <tr><th scope="row">水桶、足量清水、滅火毯、適用滅火器材</th><td>依校方、場地與爐型配置</td><td>生火與全場安全；依設備確認熄火方式，不能用固定套數取代評估。</td></tr>
+          <tr><th scope="row">預切透明寶特瓶、濾布或棉</th><td>各 3 個／份</td><td>濾水：每組各 1 個／份；瓶身由成人預切並包覆銳邊。</td></tr>
+          <tr><th scope="row">細砂、粗砂、小礫石、大礫石</th><td>每種各 3 份</td><td>濾水：共 3 套，份量依瓶身課前試裝。</td></tr>
+          <tr><th scope="row">混濁水分裝容器、濾出水收集容器</th><td>各 3 個，共 6 個</td><td>濾水：不同用途分開，全部貼「實驗用，不可飲用」。</td></tr>
+          <tr><th scope="row">相同刻度量杯</th><td>3 個</td><td>濾水：每組 1 個，控制比較用水量。</td></tr>
+          <tr><th scope="row">人工混濁水、清洗與收整用清水</th><td>各 1 批</td><td>濾水：每組等量，總水量依課前試做決定；不取未知污水。</td></tr>
+          <tr><th scope="row">實驗廢水收集桶、不可飲用標籤</th><td>桶 1 個；標籤 1 批</td><td>濾水：標籤涵蓋濾瓶、水樣及接水容器，與飲水杯分開。</td></tr>
+          <tr><th scope="row">防水布、噴水壺</th><td>各 3 塊／個</td><td>庇護：每組各 1，防水布能遮蔽 1–2 人；另備少量測試用清水。</td></tr>
+          <tr><th scope="row">哨子、反光板或鏡面</th><td>各 3 個／面</td><td>SOS：每組各 1；哨子固定個人使用，不共用吹嘴。</td></tr>
+          <tr><th scope="row">醒目布條、大型 SOS 紙板</th><td>各 3 套</td><td>SOS：每組各 1 套，尺寸與用量依安全空間配置。</td></tr>
+          <tr><th scope="row">任務／觀察紀錄紙、模擬通報卡、筆</th><td>紀錄紙每關 3 份（或合併為 3 本）；通報卡 3 份；筆 3 支</td><td>六關共用文具；紀錄欄位須涵蓋各關，不重複準備已合併的表單。</td></tr>
+          <tr><th scope="row">計時器／計時工具</th><td>全場 1 個；需要各組同步量測時另配至共 3 個</td><td>六關共用；濾水亦可輪流計時，不必把各關數量相加。</td></tr>
+          <tr><th scope="row">警戒、動線、熱區、冷卻區與集合點標示</th><td>1 批</td><td>全場共用，涵蓋所有活動區。</td></tr>
+          <tr><th scope="row">急救箱、一般操作手套、垃圾袋、收整用布</th><td>各 1 批；急救箱至少 1 組</td><td>全場共用，由成人管理；一般手套不能代替耐熱手套。</td></tr>
+          <tr><th scope="row">手機或通訊工具</th><td>1 部</td><td>成人保管，確認電量與緊急聯絡方式；練習不撥緊急號碼。</td></tr>
+          <tr><th scope="row">雨天：L 形冷態模型、紙帶、小風扇</th><td>模型 3 套、紙帶 3 份、風扇 1 個</td><td>生火替代：紙筒／預製模型，透明盒可作支架，紙材模型絕不點火。</td></tr>
+          <tr><th scope="row">雨天：桌面庇護模型材料</th><td>小防水布、短繩、夾子、穩固低支架各 3 套</td><td>庇護替代：可沿用現有材料，尺寸適合桌面，由成人確認固定。</td></tr>
+          <tr><th scope="row">雨天：防水托盤／桌面保護墊</th><td>3 個／份</td><td>濾水、桌面庇護依序共用，使用後先清潔。</td></tr>
+          <tr><th scope="row">選配：活性碳</th><td>3 份</td><td>濾水延伸觀察，非必備，不保證飲用安全。</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small">課前另確認明火許可、天候、成人配置與校園安全空間。雨天或禁火時不啟用明火器材，保留冷態教學材料；各課程的詳細用途仍可在六關材料清單查看。</p>
+    </section>
+    <section class="teacher" id="teacher"><h2>教師準備與現場觀察</h2><p>所有瓶身切割、金屬加工與銳邊處理都在課前由成人完成。練習頁通過不代表已具備實作能力，請另做現場觀察。</p><div class="teacher-columns"><div><h3>開課前確認</h3><ul><li>校方明火許可、天候、場地、集合點與緊急處理流程。</li><li>指南針每組 1 個、備用 1 個；軟繩每人 1 段，玩偶或求生包每組 1 個。</li><li>預製穩固火箭爐 1–2 組、耐熱墊、長夾、金屬盤；依場地備水桶、滅火毯及適用滅火器材。</li><li>成人課前試燒並確認熄火方式。熱區以企劃書「至少半徑 1 公尺」為起點，依設備說明、風向與場地擴大，不能視為通用安全距離。</li><li>每組濾瓶、濾布、砂、礫石、容器及人工混濁水；容器貼「實驗用，不可飲用」，與水杯分開。</li><li>每組防水布、夾子、繩索、安全固定點、噴水壺、哨子、反光板、醒目布、紙板。</li><li>共用任務卡、計時器、急救箱、手套、垃圾袋；雨天備冷態模型、紙帶與小風扇。</li></ul></div><div><h3>各關輪替的工作</h3><dl><dt>隊長</dt><dd>讀任務、協調分工、確認收整。</dd><dt>安全官</dt><dd>提醒安全範圍；發現風險立即請成人處理，不代替成人監督。</dd><dt>操作員</dt><dd>按講師指示使用器材，輪流操作。</dd><dt>紀錄員</dt><dd>記錄預測、觀察、改良與理由。</dd></dl><h3>停止活動與求助</h3><p>發生燙傷、割傷、誤飲、煙霧或跌倒時，立即停止該區操作並通知負責成人，依校園急救流程處置；急迫危險由成人通報 119。不要讓其他學生繼續接近熱爐或事故區。</p></div></div><h3>175–180 分鐘｜總結與收整</h3><p>每組說出一項「今天改變的判斷」：迷途不亂走、繩結不承載人體、熱爐不可碰、清水未必能喝、庇護要測試、求救要說位置。清點器材、處理實驗水、確認爐體由成人完全冷卻後收納，最後頒發徽章或證書。</p><button class="quiet" id="print" type="button">列印課程、材料總清單與學習紀錄</button></section>
     <section class="sources"><h2>課程依據</h2><p>課程架構依使用者提供的《校園野外求生挑戰營＿完整活動企劃書》。日期依本次活動設定；未公開原始文件、內部名單或照片。</p><p>濾水與消毒限制參考 <a href="https://www.cdc.gov/water-emergency/about/index.html">CDC</a> 與 <a href="https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water">EPA</a>；繩結依 <a href="https://prod-cms.scouts.org.uk/media/2709/scout-adventures-simple-knots-guide.pdf">Scouts</a> 與 <a href="https://www.animatedknots.com/">Animated Knots</a>；火三角、迷途與求救依 <a href="https://www.nps.gov/articles/gtgemergencyplan.htm">NPS</a>。<a href="docs/references.md">完整查核與火箭爐來源</a> · <a href="docs/camp-course-mapping.md">課程對照表</a></p></section>
   </main>
-  <footer>黑熊老師 · 校園野外求生挑戰營 · 營隊擴充 1.4.1 · 2026-12-04</footer>
+  <footer>黑熊老師 · 校園野外求生挑戰營 · 營隊擴充 1.4.2 · 2026-12-04</footer>
 </body>
 </html>
