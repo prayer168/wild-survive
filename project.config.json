@@ -4,12 +4,12 @@
   "projectName": "wild_survive",
   "repositoryName": "wild-survive",
   "repositoryNameSource": "user",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "language": "zh-TW",
-  "audience": "國小五年級至國中低年級與一般初學者",
-  "mode": "閱讀型手冊＋生火、指南針與辨位術互動教材",
+  "audience": "原手冊國小五年級以上；校園營隊國小一至六年級，由成人帶領",
+  "mode": "閱讀型手冊＋生火、指南針與辨位術互動教材＋180分鐘六關校園營隊",
   "imagePolicy": "All editorial images generated with Image 2.0",
-  "checkedAt": "2026-08-01",
+  "checkedAt": "2026-12-04",
   "repositoryUrl": "https://github.com/prayer168/wild-survive",
   "pagesUrl": "https://prayer168.github.io/wild-survive/"
 }

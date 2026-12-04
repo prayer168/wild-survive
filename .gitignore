@@ -6,3 +6,4 @@ Thumbs.db
 .env*
 !.env.example
 docs/desktop-full.png
+docs/camp-qa/

@@ -1,5 +1,26 @@
 # 資料來源與查核紀錄
 
+## 2026-12-04 校園營隊增補查核
+
+本節只涵蓋 1.4.0 新增的營隊內容；不表示原站所有外部連結或醫療資訊都已於本日重查。各來源只重新撰寫摘要與提供連結，未重製其圖片、圖表或長段文字。營隊氣流 SVG 為自行製作的概念示意，不是爐具製作尺寸圖，也不呈現量測數據。
+
+| 內容 | 本日讀取來源 | 使用範圍 |
+|---|---|---|
+| 課程時程與對象 | 使用者提供《校園野外求生挑戰營_完整活動企劃書.docx》20節與表格 | 180分鐘、6關、材料、角色、混齡、雨天備案；不公開原文件 |
+| 迷途與求援 | [NPS Outdoor Emergency Plan](https://www.nps.gov/articles/gtgemergencyplan.htm)、[NPS Trip Planning Guide](https://www.nps.gov/articles/upload/NPS-Trip-Planning-Guide-Package-1.pdf) | 避開立即危險、結伴、安全處待援、吹哨與位置通報；相同機關交叉確認情境 |
+| 指南針 | [USGS 地圖與指南針](https://www.usgs.gov/educational-resources/how-use-a-compass-a-usgs-topographic-map)、原站已記錄之 NOAA 磁偏角與國內定向資源 | 磁北與地圖北的區別；校園方位仍由講師實測，方格圖是示意 |
+| 繩結用途與操作 | [Scouts Common Knots](https://prod-cms.scouts.org.uk/media/2709/scout-adventures-simple-knots-guide.pdf)、[Animated Knots 平結](https://www.animatedknots.com/square-knot)、[雙半結](https://www.animatedknots.com/two-half-hitches-knot)、[稱人結](https://www.animatedknots.com/bowline-knot) | 三種繩結步驟、用途；平結包束與滑脫限制，禁止人體承重 |
+| 火三角 | [NPS There Must Be All Three](https://www.nps.gov/articles/wildlandfire-facts-fuel-heat-oxygen.htm)、下列 GIZ 火箭爐手冊 | 熱、燃料、氧氣與供氣關係；不引用來源中的氧濃度數值 |
+| 火箭爐抽氣與限制 | [GIZ Rocket Brick Stove — Builder’s Manual & User’s Guide，頁2–3](https://energypedia.info/images/8/8d/En-GIZ_Kenya_brick-rocket-stove-builder%27s-manual-2011.pdf)、[Aprovecho/WFP Cooking with Less Fuel: Breathing Less Smoke，第2、3章](https://energypedia.info/images/1/16/Aprovecho-Cooking_with_Less_Fuel_5-2-2006.pdf)、[Rocket Stove Institute — Larry Winiarski 原理](https://rocketstoveinstitute.org/ten-commandments-of-combustion/) | 供氣、保溫燃燒通道、抽氣、燃料末端與熱傳；未將特定設計的溫度、省柴比例推廣成通則 |
+| 室內燃燒與CO | [CDC 停電安全](https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html)、[CPSC Carbon Monoxide Fact Sheet](https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet) | 不在教室、穿堂、帳篷與庇護內燃燒；無煙與無味不代表無一氧化碳 |
+| 過濾與飲水限制 | [CDC How to Make Water Safe in an Emergency](https://www.cdc.gov/water-emergency/about/index.html)、[EPA Emergency Disinfection of Drinking Water](https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water) | 清澈不能證明安全；過濾與煮沸都無法解決所有污染；不將教學濾瓶用作飲水設備 |
+
+補充：查詢到的 Aprovecho 官方舊文網址在本次開啟時跳轉至無關商品頁，因此不把該頁列為證據，改用可讀取的原機構出版手冊鏡像。Peace Corps PDF 本次瀏覽工具無法讀取全文，未當作唯一依據。EPA 頁面海拔括號換算存在不一致，本次新增營隊內容不採其數值，且不修改原站以CDC為據的煮沸時間。
+
+安全距離、明火許可、實際爐型與人力配置不是來源能代替現場確認的事項。熱區採企劃書起點並要求依設備規範、風向與場地擴大；雨天預設冷態教學。
+
+---
+
 最後查核：2026-07-28
 
 本網站使用「預防優先、在地規定優先、醫療與救援交給專業」的整理原則。文字均為重新編寫摘要，沒有直接複製長段原文。若即時公告、法規或醫療指引與本教材不同，應以主管機關最新資訊為準。
